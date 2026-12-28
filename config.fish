@@ -1,10 +1,8 @@
 # My fish config. Not much to see here; just some pretty standard stuff.
 
 ### ADDING TO THE PATH
-# First line removes the path; second line sets it.  Without the first line,
-# your path gets massive and fish becomes very slow.
-set -e fish_user_paths
-set -U fish_user_paths $HOME/.bin  $HOME/.local/bin $HOME/.emacs.d/bin $HOME/Applications /var/lib/flatpak/exports/bin/ $fish_user_paths
+# Add user and application directories to the path.
+fish_add_path $HOME/.bin $HOME/.local/bin $HOME/.emacs.d/bin $HOME/Applications /var/lib/flatpak/exports/bin
 
 ### EXPORT ###
 set fish_greeting                                 # Supresses fish's intro message
